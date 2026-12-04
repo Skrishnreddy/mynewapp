@@ -14,7 +14,7 @@ spec:
     spec:
       containers:
       - name: mynewapp
-        image: 879381276096.dkr.ecr.us-west-2.amazonaws.com/mynewapp:latest
+        image: <AWS_ACCOUNT_ID>.dkr.ecr.us-west-2.amazonaws.com/mynewapp:latest
         imagePullPolicy: Always  # Ensure that the latest image is always pulled
         ports:
         - containerPort: 8080

@@ -1,7 +1,7 @@
 {
   "pipeline": {
     "name": "mynewapp-pipeline",
-    "roleArn": "arn:aws:iam::879381276096:role/service-role/AWSCodePipelineServiceRole",
+    "roleArn": "arn:aws:iam::<AWS_ACCOUNT_ID>:role/service-role/AWSCodePipelineServiceRole",
     "artifactStore": {
       "type": "S3",
       "location": "mynewapp-pipeline-artifacts"
@@ -92,7 +92,7 @@
               "version": "1"
             },
             "configuration": {
-              "TopicArn": "arn:aws:sns:us-west-2:879381276096:codepipeline-notifications"
+              "TopicArn": "arn:aws:sns:us-west-2:<AWS_ACCOUNT_ID>:codepipeline-notifications"
             }
           }
         ]
